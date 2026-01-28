@@ -1,0 +1,13 @@
+{
+  "name": "coffee-pack",
+  "version": "1.0.0",
+  "author": "ektupy",
+  "description": "Coffee mug sprite for testing remote sprite packs",
+  "license": "CC-BY-4.0",
+  "sprites": {
+    "coffee_mug": {
+      "default": "sprites/coffee_mug.svg",
+      "blue": "sprites/coffee_mug_blue.svg"
+    }
+  }
+}
